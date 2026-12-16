@@ -1,18 +1,18 @@
 {
-  "version": "0.18.1",
-  "tag": "v0.18.1",
-  "publishedAt": "2026-10-13T07:55:13.265Z",
-  "previousVersion": "0.18.0",
+  "version": "0.19.0",
+  "tag": "v0.19.0",
+  "publishedAt": "2026-12-16T02:44:45.948Z",
+  "previousVersion": "0.18.1",
   "changelog": [
-    "**Сотрудники с кириллицей в каталоге снова могут войти в систему.**",
-    "Образ API запускается: сид больше не ищется по несуществующему пути.",
-    "Релиз собирается: три ошибки в самой сборке не давали его выпустить."
+    "Нативная установка из исходников снова завершается до запуска сервисов (релиз активируется после сборки).",
+    "Резервные копии работают на нативной установке с внешней PostgreSQL по TCP, без доступа к docker.sock.",
+    "Установочные права, выданные вручную, больше не сбрасываются после перезапуска API."
   ],
   "images": {
-    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.18.1",
-    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.18.1"
+    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.19.0",
+    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.19.0"
   },
   "assets": {
-    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.18.1/helpdesk-portal-0.18.1-native.tar.gz"
+    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.19.0/helpdesk-portal-0.19.0-native.tar.gz"
   }
 }
