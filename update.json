@@ -1,18 +1,18 @@
 {
-  "version": "0.19.0",
-  "tag": "v0.19.0",
-  "publishedAt": "2026-12-16T03:02:21.126Z",
-  "previousVersion": "0.18.1",
+  "version": "0.19.1",
+  "tag": "v0.19.1",
+  "publishedAt": "<время публикации>",
+  "previousVersion": "0.19.0",
   "changelog": [
-    "Нативная установка из исходников снова завершается до запуска сервисов (релиз активируется после сборки).",
-    "Резервные копии работают на нативной установке с внешней PostgreSQL по TCP, без доступа к docker.sock.",
-    "Установочные права, выданные вручную, больше не сбрасываются после перезапуска API."
+    "Нативная установка: web-прокси к API больше не зависит от Docker-имени `api` и работает с кастомным портом API.",
+    "Обновление из приватного GitHub-репозитория снова скачивается по токену (через GitHub API assets).",
+    "Исправлена ошибка 401 при сохранении пользователя в настройках."
   ],
   "images": {
-    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.19.0",
-    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.19.0"
+    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.19.1",
+    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.19.1"
   },
   "assets": {
-    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.19.0/helpdesk-portal-0.19.0-native.tar.gz"
+    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.19.1/helpdesk-portal-0.19.1-native.tar.gz"
   }
 }
