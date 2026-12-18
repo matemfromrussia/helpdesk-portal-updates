@@ -1,19 +1,18 @@
 {
-  "version": "0.19.1",
-  "tag": "v0.19.1",
-  "publishedAt": "2026-12-16T09:02:08.427Z",
-  "previousVersion": "0.19.0",
+  "version": "0.19.2",
+  "tag": "v0.19.2",
+  "publishedAt": "2026-12-18T03:06:11.340Z",
+  "previousVersion": "0.19.1",
   "changelog": [
-    "Нативная установка: web-прокси к API больше не зависит от Docker-имени `api` и работает с кастомным портом API.",
-    "Обновление из приватного GitHub-репозитория снова скачивается по токену (через GitHub API assets).",
-    "Исправлена ошибка 401 при сохранении пользователя в настройках.",
-    "Исправлен bind с DN содержащим кириллицу и спецсимволы (запятые в имени)."
+    "Заявки: добавлены поля «Кабинет / офис» и «Телефон для связи» (с доп. номером/текстом) в форме создания, редактирования и карточке заявки.",
+    "Список заявок: у архивных заявок добавлена иконка в бейдже «Архив».",
+    "Категории: нельзя выбрать отдел (родительскую категорию) как категорию заявки."
   ],
   "images": {
-    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.19.1",
-    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.19.1"
+    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.19.2",
+    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.19.2"
   },
   "assets": {
-    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.19.1/helpdesk-portal-0.19.1-native.tar.gz"
+    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.19.2/helpdesk-portal-0.19.2-native.tar.gz"
   }
 }
