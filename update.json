@@ -1,8 +1,8 @@
 {
-  "version": "0.20.0",
-  "tag": "v0.20.0",
-  "publishedAt": "2026-12-23T03:42:40.439Z",
-  "previousVersion": "0.19.2",
+  "version": "0.20.1",
+  "tag": "v0.20.1",
+  "publishedAt": "2026-12-25T02:07:53.160Z",
+  "previousVersion": "0.20.0",
   "changelog": [
     "Заявки: добавлена поддержка отделов (departments) — корневые категории как отделы, фильтрация по отделам, назначение отделов пользователям, department-aware assignment и transfers.",
     "Заявки: добавлено поле `departmentId` и связь `department` в Ticket model.",
@@ -20,13 +20,14 @@
     "Заявки: добавлено право `tickets.transfer_department` для MANAGER/ADMIN.",
     "Заявки: department-scoped visibility для пользователей с `tickets.view_all` но без `tickets.view_all_departments`.",
     "Заявки: добавлена смена заявителя в карточке заявки (поиск по активным пользователям, включая LDAP; подтверждение; аудит; уведомления старому и новому заявителю).",
-    "Права: добавлены `tickets.change_reporter` и `tickets.change_reporter_archived` (по умолчанию только SUPER_ADMIN; выдаются гранулярно)."
+    "Права: добавлены `tickets.change_reporter` и `tickets.change_reporter_archived` (по умолчанию только SUPER_ADMIN; выдаются гранулярно).",
+    "Шапка: название портала кликабельно и ведёт на главную; письмо CSAT использует имя портала из настроек; на главной/в профиле показываются обе кнопки «Главная» и «Профиль»."
   ],
   "images": {
-    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.20.0",
-    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.20.0"
+    "api": "ghcr.io/matemfromrussia/helpdesk-portal-api:0.20.1",
+    "web": "ghcr.io/matemfromrussia/helpdesk-portal-web:0.20.1"
   },
   "assets": {
-    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.20.0/helpdesk-portal-0.20.0-native.tar.gz"
+    "native": "https://github.com/matemfromrussia/helpdesk-portal/releases/download/v0.20.1/helpdesk-portal-0.20.1-native.tar.gz"
   }
 }
