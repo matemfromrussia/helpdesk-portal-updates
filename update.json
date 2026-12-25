@@ -1,7 +1,7 @@
 {
   "version": "0.20.1",
   "tag": "v0.20.1",
-  "publishedAt": "2026-12-25T02:53:14.815Z",
+  "publishedAt": "2026-12-25T03:16:47.221Z",
   "previousVersion": "0.20.0",
   "changelog": [
     "Заявки: добавлена поддержка отделов (departments) — корневые категории как отделы, фильтрация по отделам, назначение отделов пользователям, department-aware assignment и transfers.",
